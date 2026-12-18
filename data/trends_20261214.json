@@ -1,0 +1,641 @@
+[
+    {
+        "post_id": 50882876,
+        "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+        "category": "technology",
+        "score": 410,
+        "num_comments": 96,
+        "author": "lumpa",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50879762,
+        "title": "Google Fi adds Verizon as a second 5G network",
+        "category": "technology",
+        "score": 240,
+        "num_comments": 173,
+        "author": "pcvetkovski",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50869724,
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "category": "technology",
+        "score": 603,
+        "num_comments": 191,
+        "author": "xnx",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50798138,
+        "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
+        "category": "technology",
+        "score": 78,
+        "num_comments": 15,
+        "author": "at1as",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50883914,
+        "title": "Young viewers are losing interest in AI-made content",
+        "category": "technology",
+        "score": 503,
+        "num_comments": 610,
+        "author": "randycupertino",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50881178,
+        "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+        "category": "technology",
+        "score": 1,
+        "num_comments": 0,
+        "author": "rooppal",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50879862,
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "category": "technology",
+        "score": 409,
+        "num_comments": 261,
+        "author": "theanonymousone",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50812187,
+        "title": "An FSK radio on a tiny open-source chip",
+        "category": "technology",
+        "score": 71,
+        "num_comments": 12,
+        "author": "hasheddan",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50875702,
+        "title": "Apple's password reset was offline with error 503",
+        "category": "technology",
+        "score": 382,
+        "num_comments": 223,
+        "author": "sandebert",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50881179,
+        "title": "OpenDNS Service Unavailable to Users in Belgium",
+        "category": "technology",
+        "score": 32,
+        "num_comments": 14,
+        "author": "mritzmann",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50850086,
+        "title": "Reprogramming Kernels for Rubin",
+        "category": "technology",
+        "score": 10,
+        "num_comments": 5,
+        "author": "matt_d",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50884641,
+        "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+        "category": "technology",
+        "score": 26,
+        "num_comments": 15,
+        "author": "MilnerRoute",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50884948,
+        "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
+        "category": "technology",
+        "score": 18,
+        "num_comments": 2,
+        "author": "berkeleyjunk",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50810823,
+        "title": "TldrTLS: TLS in Plain English",
+        "category": "technology",
+        "score": 39,
+        "num_comments": 6,
+        "author": "vinhnx",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50868134,
+        "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+        "category": "technology",
+        "score": 127,
+        "num_comments": 48,
+        "author": "tuct",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50863065,
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "category": "technology",
+        "score": 776,
+        "num_comments": 217,
+        "author": "LatentFox",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50842627,
+        "title": "A Brain Tumor Patient's Journey",
+        "category": "technology",
+        "score": 102,
+        "num_comments": 24,
+        "author": "sebg",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50879674,
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "category": "technology",
+        "score": 98,
+        "num_comments": 65,
+        "author": "Anon84",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50878719,
+        "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+        "category": "technology",
+        "score": 109,
+        "num_comments": 54,
+        "author": "JumpCrisscross",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50848787,
+        "title": "Is your son an open source AI hacker?",
+        "category": "technology",
+        "score": 1161,
+        "num_comments": 203,
+        "author": "lxe",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50875692,
+        "title": "Spain's ISPs block IP addresses a football league picks, every match day",
+        "category": "technology",
+        "score": 38,
+        "num_comments": 3,
+        "author": "nirvanis",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50885549,
+        "title": "Microsoft Azure affecting multiple cloud server systems",
+        "category": "technology",
+        "score": 10,
+        "num_comments": 1,
+        "author": "kuritzu",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50883720,
+        "title": "AI boom drives record rise in computer prices",
+        "category": "technology",
+        "score": 20,
+        "num_comments": 10,
+        "author": "hannakrause",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50861722,
+        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+        "category": "technology",
+        "score": 286,
+        "num_comments": 78,
+        "author": "ninjascotsman",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50871734,
+        "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+        "category": "technology",
+        "score": 277,
+        "num_comments": 209,
+        "author": "haunter",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50876644,
+        "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+        "category": "worldnews",
+        "score": 363,
+        "num_comments": 150,
+        "author": "kotrys_bartas",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50861500,
+        "title": "How Diplomats See the World",
+        "category": "worldnews",
+        "score": 915,
+        "num_comments": 207,
+        "author": "jdjxicndkso",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50880412,
+        "title": "Global Azure Outage",
+        "category": "worldnews",
+        "score": 250,
+        "num_comments": 58,
+        "author": "bumblehean",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50872883,
+        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+        "category": "worldnews",
+        "score": 197,
+        "num_comments": 26,
+        "author": "flotwig",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50874099,
+        "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+        "category": "worldnews",
+        "score": 64,
+        "num_comments": 0,
+        "author": "f00dball",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50856949,
+        "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+        "category": "worldnews",
+        "score": 121,
+        "num_comments": 32,
+        "author": "thebeardisred",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50850084,
+        "title": "Compromising Global Passport, Visa and Immigration Systems",
+        "category": "worldnews",
+        "score": 517,
+        "num_comments": 172,
+        "author": "matteason",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50879591,
+        "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Agent Systems",
+        "category": "worldnews",
+        "score": 3,
+        "num_comments": 0,
+        "author": "Anon84",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50880885,
+        "title": "F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap",
+        "category": "worldnews",
+        "score": 10,
+        "num_comments": 9,
+        "author": "pmontra",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50872955,
+        "title": "SciFi Book Awards Browser",
+        "category": "worldnews",
+        "score": 22,
+        "num_comments": 14,
+        "author": "ericrosedev",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50846306,
+        "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+        "category": "worldnews",
+        "score": 376,
+        "num_comments": 131,
+        "author": "piotrgrabowski",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50831660,
+        "title": "The x86-64 levels do not match the hardware",
+        "category": "worldnews",
+        "score": 146,
+        "num_comments": 88,
+        "author": "zdw",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50828034,
+        "title": "Continual Learning with Symbolic World Models",
+        "category": "worldnews",
+        "score": 29,
+        "num_comments": 3,
+        "author": "easterncalculus",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50885640,
+        "title": "China scales laser refining of weapons-grade plutonium for mass production",
+        "category": "worldnews",
+        "score": 5,
+        "num_comments": 2,
+        "author": "mmooss",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50855370,
+        "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+        "category": "worldnews",
+        "score": 61,
+        "num_comments": 24,
+        "author": "joemoon",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50800730,
+        "title": "The War Thunder Forum Closure",
+        "category": "worldnews",
+        "score": 187,
+        "num_comments": 286,
+        "author": "Doubleguitars",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50802424,
+        "title": "Beyond the Theorem Economy",
+        "category": "worldnews",
+        "score": 123,
+        "num_comments": 45,
+        "author": "jlev1",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50753954,
+        "title": "Electronic hardware design rules",
+        "category": "worldnews",
+        "score": 544,
+        "num_comments": 170,
+        "author": "teleforce",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50810109,
+        "title": "Plasma physics progress towards fusion energy",
+        "category": "worldnews",
+        "score": 201,
+        "num_comments": 157,
+        "author": "sam",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50885854,
+        "title": "Ideaspace",
+        "category": "science",
+        "score": 12,
+        "num_comments": 5,
+        "author": "corwinstephen",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50884005,
+        "title": "Show HN: SuggestAPI – The discovery layer for modern commerce",
+        "category": "science",
+        "score": 5,
+        "num_comments": 1,
+        "author": "cbo5",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50852427,
+        "title": "A Statement from Cryptography Researchers",
+        "category": "science",
+        "score": 570,
+        "num_comments": 169,
+        "author": "johnwards",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50879722,
+        "title": "Apfelkern – run user space macOS on Linux",
+        "category": "science",
+        "score": 5,
+        "num_comments": 0,
+        "author": "pmeyerp",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50856761,
+        "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+        "category": "science",
+        "score": 641,
+        "num_comments": 425,
+        "author": "g-b-r",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50856305,
+        "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+        "category": "science",
+        "score": 122,
+        "num_comments": 60,
+        "author": "ibobev",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50810679,
+        "title": "The Squishy Physics Behind Sticky Notes",
+        "category": "science",
+        "score": 12,
+        "num_comments": 1,
+        "author": "bookofjoe",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50843816,
+        "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+        "category": "science",
+        "score": 18,
+        "num_comments": 5,
+        "author": "cdavies888",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50821821,
+        "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+        "category": "science",
+        "score": 179,
+        "num_comments": 197,
+        "author": "fbrusch",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50813672,
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "category": "science",
+        "score": 507,
+        "num_comments": 212,
+        "author": "tptacek",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50784883,
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "category": "science",
+        "score": 981,
+        "num_comments": 348,
+        "author": "iamjs",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50873560,
+        "title": "The Superhuman Era in Quantum Computing Theory",
+        "category": "science",
+        "score": 6,
+        "num_comments": 0,
+        "author": "odig",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50730738,
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "category": "science",
+        "score": 2785,
+        "num_comments": 1302,
+        "author": "intunderflow",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50884140,
+        "title": "A.I. Companies Are Doing Science Experiments. Regulate Them That Way",
+        "category": "science",
+        "score": 6,
+        "num_comments": 0,
+        "author": "Anon84",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50771154,
+        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+        "category": "science",
+        "score": 259,
+        "num_comments": 85,
+        "author": "tech234a",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50854572,
+        "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+        "category": "entertainment",
+        "score": 84,
+        "num_comments": 45,
+        "author": "tommygamedev",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50854081,
+        "title": "Show HN: Factorio-Like with Unreliable Components",
+        "category": "entertainment",
+        "score": 20,
+        "num_comments": 8,
+        "author": "zug_zug",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50867196,
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "category": "entertainment",
+        "score": 408,
+        "num_comments": 86,
+        "author": "coconutrandom",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50838363,
+        "title": "Show HN: I built a retro game console for my kids",
+        "category": "entertainment",
+        "score": 405,
+        "num_comments": 109,
+        "author": "simedw",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50879602,
+        "title": "1.22B Tokens to Build a Procedural <15k-Vertex Anime 3D Character Compiler",
+        "category": "entertainment",
+        "score": 5,
+        "num_comments": 0,
+        "author": "efaj",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50793339,
+        "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+        "category": "entertainment",
+        "score": 99,
+        "num_comments": 8,
+        "author": "notinvariant",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50818663,
+        "title": "Kodak revives microfilm for long-term records preservation",
+        "category": "entertainment",
+        "score": 508,
+        "num_comments": 276,
+        "author": "datruck",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50803561,
+        "title": "Die Hards in Conway's Game of Life",
+        "category": "entertainment",
+        "score": 55,
+        "num_comments": 12,
+        "author": "elsewhen",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50767286,
+        "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+        "category": "entertainment",
+        "score": 165,
+        "num_comments": 285,
+        "author": "haunter",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50724117,
+        "title": "When your kids cut snowflakes this December, teach them prime factorization",
+        "category": "entertainment",
+        "score": 185,
+        "num_comments": 86,
+        "author": "moultano",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50835846,
+        "title": "Investigating an early 2000s video game licensing system",
+        "category": "entertainment",
+        "score": 15,
+        "num_comments": 1,
+        "author": "permitcore_dev",
+        "collected_at": "2026-12-14 15:25:00"
+    },
+    {
+        "post_id": 50809016,
+        "title": "Measuring the impact of ads on Netflix",
+        "category": "entertainment",
+        "score": 63,
+        "num_comments": 111,
+        "author": "mfrw",
+        "collected_at": "2026-12-14 15:25:00"
+    }
+]

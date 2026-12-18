@@ -1,0 +1,72 @@
+post_id,title,category,score,num_comments,author,collected_at
+50882876,I’m leaving Canonical and planning to support open source software in Namibia,technology,410,96,lumpa,2026-12-14 15:25:00
+50879762,Google Fi adds Verizon as a second 5G network,technology,240,173,pcvetkovski,2026-12-14 15:25:00
+50869724,AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors,technology,603,191,xnx,2026-12-14 15:25:00
+50798138,The Tiny Chip That Powers Montreal Subway Tickets (2024),technology,78,15,at1as,2026-12-14 15:25:00
+50883914,Young viewers are losing interest in AI-made content,technology,503,610,randycupertino,2026-12-14 15:25:00
+50881178,Bild AI (YC W25) Is a Founding Product Engineer,technology,1,0,rooppal,2026-12-14 15:25:00
+50879862,AI is writing the equivalent of the public internet every 15 days,technology,409,261,theanonymousone,2026-12-14 15:25:00
+50812187,An FSK radio on a tiny open-source chip,technology,71,12,hasheddan,2026-12-14 15:25:00
+50875702,Apple's password reset was offline with error 503,technology,382,223,sandebert,2026-12-14 15:25:00
+50881179,OpenDNS Service Unavailable to Users in Belgium,technology,32,14,mritzmann,2026-12-14 15:25:00
+50850086,Reprogramming Kernels for Rubin,technology,10,5,matt_d,2026-12-14 15:25:00
+50884641,Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out,technology,26,15,MilnerRoute,2026-12-14 15:25:00
+50884948,"Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",technology,18,2,berkeleyjunk,2026-12-14 15:25:00
+50810823,TldrTLS: TLS in Plain English,technology,39,6,vinhnx,2026-12-14 15:25:00
+50868134,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus,technology,127,48,tuct,2026-12-14 15:25:00
+50863065,Search smuggling: AI rigs its research to prove its point,technology,776,217,LatentFox,2026-12-14 15:25:00
+50842627,A Brain Tumor Patient's Journey,technology,102,24,sebg,2026-12-14 15:25:00
+50879674,AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading,technology,98,65,Anon84,2026-12-14 15:25:00
+50878719,'The era of NDAs is over': Tech companies retrench under pressure,technology,109,54,JumpCrisscross,2026-12-14 15:25:00
+50848787,Is your son an open source AI hacker?,technology,1161,203,lxe,2026-12-14 15:25:00
+50875692,"Spain's ISPs block IP addresses a football league picks, every match day",technology,38,3,nirvanis,2026-12-14 15:25:00
+50885549,Microsoft Azure affecting multiple cloud server systems,technology,10,1,kuritzu,2026-12-14 15:25:00
+50883720,AI boom drives record rise in computer prices,technology,20,10,hannakrause,2026-12-14 15:25:00
+50861722,Acorn Computers co-founder Chris Curry dies aged 80,technology,286,78,ninjascotsman,2026-12-14 15:25:00
+50871734,"Seagate has sold out all of next years HDD supply, raising prices to test demand",technology,277,209,haunter,2026-12-14 15:25:00
+50876644,I turned my hometown into a 144 km² open world by talking to an old Echo Dot,worldnews,363,150,kotrys_bartas,2026-12-14 15:25:00
+50861500,How Diplomats See the World,worldnews,915,207,jdjxicndkso,2026-12-14 15:25:00
+50880412,Global Azure Outage,worldnews,250,58,bumblehean,2026-12-14 15:25:00
+50872883,Extracting Smart Home Device Firmware with Electromagnetic Fault Injection,worldnews,197,26,flotwig,2026-12-14 15:25:00
+50874099,Tracing PostgreSQL Production Builds with eBPF and Dwarf,worldnews,64,0,f00dball,2026-12-14 15:25:00
+50856949,RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards,worldnews,121,32,thebeardisred,2026-12-14 15:25:00
+50850084,"Compromising Global Passport, Visa and Immigration Systems",worldnews,517,172,matteason,2026-12-14 15:25:00
+50879591,NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Agent Systems,worldnews,3,0,Anon84,2026-12-14 15:25:00
+50880885,F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap,worldnews,10,9,pmontra,2026-12-14 15:25:00
+50872955,SciFi Book Awards Browser,worldnews,22,14,ericrosedev,2026-12-14 15:25:00
+50846306,Breaking HDCP 2.x – Part 1: Keys in the Firmware,worldnews,376,131,piotrgrabowski,2026-12-14 15:25:00
+50831660,The x86-64 levels do not match the hardware,worldnews,146,88,zdw,2026-12-14 15:25:00
+50828034,Continual Learning with Symbolic World Models,worldnews,29,3,easterncalculus,2026-12-14 15:25:00
+50885640,China scales laser refining of weapons-grade plutonium for mass production,worldnews,5,2,mmooss,2026-12-14 15:25:00
+50855370,"Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",worldnews,61,24,joemoon,2026-12-14 15:25:00
+50800730,The War Thunder Forum Closure,worldnews,187,286,Doubleguitars,2026-12-14 15:25:00
+50802424,Beyond the Theorem Economy,worldnews,123,45,jlev1,2026-12-14 15:25:00
+50753954,Electronic hardware design rules,worldnews,544,170,teleforce,2026-12-14 15:25:00
+50810109,Plasma physics progress towards fusion energy,worldnews,201,157,sam,2026-12-14 15:25:00
+50885854,Ideaspace,science,12,5,corwinstephen,2026-12-14 15:25:00
+50884005,Show HN: SuggestAPI – The discovery layer for modern commerce,science,5,1,cbo5,2026-12-14 15:25:00
+50852427,A Statement from Cryptography Researchers,science,570,169,johnwards,2026-12-14 15:25:00
+50879722,Apfelkern – run user space macOS on Linux,science,5,0,pmeyerp,2026-12-14 15:25:00
+50856761,"MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",science,641,425,g-b-r,2026-12-14 15:25:00
+50856305,Secret Squares: Why Do Quadratic Forms Rule Physics?,science,122,60,ibobev,2026-12-14 15:25:00
+50810679,The Squishy Physics Behind Sticky Notes,science,12,1,bookofjoe,2026-12-14 15:25:00
+50843816,Show HN: My experiment in adapting HackerTube's model to other fields,science,18,5,cdavies888,2026-12-14 15:25:00
+50821821,Quantum attacks on ECC within the block times of most cryptocurrencies,science,179,197,fbrusch,2026-12-14 15:25:00
+50813672,Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad,science,507,212,tptacek,2026-12-14 15:25:00
+50784883,Making open-source models reliable research assistants for mathematicians,science,981,348,iamjs,2026-12-14 15:25:00
+50873560,The Superhuman Era in Quantum Computing Theory,science,6,0,odig,2026-12-14 15:25:00
+50730738,NSA advises immediate transition to post-quantum cryptography,science,2785,1302,intunderflow,2026-12-14 15:25:00
+50884140,A.I. Companies Are Doing Science Experiments. Regulate Them That Way,science,6,0,Anon84,2026-12-14 15:25:00
+50771154,Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256,science,259,85,tech234a,2026-12-14 15:25:00
+50854572,Show HN: A logic puzzle game where you guide lasers with mirrors and portals,entertainment,84,45,tommygamedev,2026-12-14 15:25:00
+50854081,Show HN: Factorio-Like with Unreliable Components,entertainment,20,8,zug_zug,2026-12-14 15:25:00
+50867196,TableTop-Beamer: Atmospheric projection mapping for tabletop board games,entertainment,408,86,coconutrandom,2026-12-14 15:25:00
+50838363,Show HN: I built a retro game console for my kids,entertainment,405,109,simedw,2026-12-14 15:25:00
+50879602,1.22B Tokens to Build a Procedural <15k-Vertex Anime 3D Character Compiler,entertainment,5,0,efaj,2026-12-14 15:25:00
+50793339,Learning differential equations from noisy time series on CPU in O(1) memory,entertainment,99,8,notinvariant,2026-12-14 15:25:00
+50818663,Kodak revives microfilm for long-term records preservation,entertainment,508,276,datruck,2026-12-14 15:25:00
+50803561,Die Hards in Conway's Game of Life,entertainment,55,12,elsewhen,2026-12-14 15:25:00
+50767286,Real Tracks Are Becoming Too Expensive for Racing Games,entertainment,165,285,haunter,2026-12-14 15:25:00
+50724117,"When your kids cut snowflakes this December, teach them prime factorization",entertainment,185,86,moultano,2026-12-14 15:25:00
+50835846,Investigating an early 2000s video game licensing system,entertainment,15,1,permitcore_dev,2026-12-14 15:25:00
+50809016,Measuring the impact of ads on Netflix,entertainment,63,111,mfrw,2026-12-14 15:25:00
