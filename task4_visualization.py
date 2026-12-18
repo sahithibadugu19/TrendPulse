@@ -1,10 +1,10 @@
-
+﻿
 import os
 import pandas as pd
 import matplotlib.pyplot as plt
 
 # Input and output paths
-INPUT_FILE = "data/trends_clean_20261214.csv"
+INPUT_FILE = "data/trends_clean_20261218.csv"
 OUTPUT_DIR = "output"
 
 
@@ -148,3 +148,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

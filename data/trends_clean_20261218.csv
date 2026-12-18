@@ -1,0 +1,77 @@
+post_id,title,category,score,num_comments,author,collected_at
+50948647,"Lies, Damned Lies, and AI Benchmarks",technology,168,66,matt_d,2026-12-18 18:38:21
+50947421,"NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",technology,356,94,goodburb,2026-12-18 18:38:21
+50947359,Open-source ~30 MB Go alternative to OpenAI Skydive,technology,160,77,bigwhite,2026-12-18 18:38:21
+50931799,"Gmail ""Send as"" for third-party accounts is staying",technology,358,150,nreece,2026-12-18 18:38:21
+50939439,"1Password autofill leaked name, email and partial card numbers",technology,507,246,mkmk,2026-12-18 18:38:21
+50946994,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,technology,83,34,Philpax,2026-12-18 18:38:21
+50948678,Show HN: Fredrin.com – The Multiplayer Software Factory,technology,29,20,jaequery,2026-12-18 18:38:21
+50944080,Pangram Bounty Claimed,technology,251,195,Philpax,2026-12-18 18:38:21
+50924121,Internet Friends,technology,3024,628,bergie,2026-12-18 18:38:21
+50936177,Ask HN: Google disabled my company's billing mail out of the blue,technology,729,294,natezwe,2026-12-18 18:38:21
+50928360,Google Search now forcing login after 30 results,technology,522,295,ihuman,2026-12-18 18:38:21
+50949205,"When the U.S. Military Implemented AI, Civilian Deaths Rose",technology,22,0,robtherobber,2026-12-18 18:38:21
+50943225,macOS securityd hands the System keychain master key to any process,technology,87,20,capncleaver,2026-12-18 18:38:21
+50948271,What Should Students of Machine Learning Still Learn?,technology,53,51,50kIters,2026-12-18 18:38:21
+50931374,Reflections on xkcd's “Internet Friends”,technology,542,376,standingpad,2026-12-18 18:38:21
+50935626,"If AI takes all the jobs, what will people do all day?",technology,147,403,tosh,2026-12-18 18:38:21
+50935726,Christianity as an alignment technology,technology,133,257,cousinbryce,2026-12-18 18:38:21
+50936289,Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM,technology,59,19,justanother,2026-12-18 18:38:21
+50938539,Google suspended our whole GCP project on a suspected Gemini terms violation,technology,442,192,attels33,2026-12-18 18:38:21
+50934336,Ask HN: Do you notice any change in the quality of software around you?,technology,59,103,vld_chk,2026-12-18 18:38:21
+50947970,Tragedy of a social media moderator in Spain and her family's fight for justice,technology,23,2,jaynetics,2026-12-18 18:38:21
+50906571,Researcher releases iOS zero-day after no response from Apple,technology,2511,1282,edent,2026-12-18 18:38:21
+50936869,Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench,technology,30,3,ecballer17,2026-12-18 18:38:21
+50939388,Technical analysis of the November 2026 security incident,technology,173,147,wondersky,2026-12-18 18:38:21
+50935927,The campaign to push Northstar web browser into Linux distributions,technology,84,78,rwmj,2026-12-18 18:38:21
+50946561,My first hardware project in Shenzhen,worldnews,137,62,meixg,2026-12-18 18:38:21
+50918356,Ubiquiti Introduces UniFi Remote and Hardware KVM,worldnews,306,133,reimertz,2026-12-18 18:38:21
+50912948,"Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",worldnews,1027,336,zdw,2026-12-18 18:38:21
+50916849,"North Korea behind 83% of global crypto theft in 2026, report says",worldnews,338,246,nephihaha,2026-12-18 18:38:21
+50936494,Bill C-22 creates the data target Ottawa's own threat assessment warns about,worldnews,200,1,iamnothere,2026-12-18 18:38:21
+50947879,Show HN: I crawled 999 EU government sites to count ODF vs. Word documents,worldnews,6,0,inoion,2026-12-18 18:38:21
+50903761,The rich world's sexual recession is getting worse,worldnews,130,305,geremiiah,2026-12-18 18:38:21
+50945838,Warren to File Bill Creating New Tax on Data Centers,worldnews,8,0,gmays,2026-12-18 18:38:21
+50921499,Advancing the Model Hardware Standard with Arm,worldnews,10,2,surprisetalk,2026-12-18 18:38:21
+50938286,US population sees sharp decline in growth as more leave country than enter,worldnews,159,183,cisc,2026-12-18 18:38:21
+50943850,Netflix's World Cup Deal Includes Free Streams for Watch Parties,worldnews,5,0,mfiguiere,2026-12-18 18:38:21
+50934863,"During WWII, Polish Refugees Found a Home in India (2018)",worldnews,6,0,nreece,2026-12-18 18:38:21
+50946192,Booking.com warns of third-party breach exposing IDs,worldnews,9,0,ftchd,2026-12-18 18:38:21
+50946609,Ban on Chinese cars makes US auto market envy of the world,worldnews,6,2,1659447091,2026-12-18 18:38:21
+50947180,Toyota Turns to China for Lessons in Building Cars Faster and Cheaper,worldnews,6,2,toomuchtodo,2026-12-18 18:38:21
+50946007,China Logs 12-Hour Days While Germany Fights to Keep Its 35-Hour Week,worldnews,5,4,RestlessMind,2026-12-18 18:38:21
+50949025,Finland warns Russian intelligence tried to hijack Signal accounts,worldnews,7,2,giuliomagnifico,2026-12-18 18:38:21
+50907830,Disrupting Claude's use in a deceptive recruitment operation for Russia's war,worldnews,50,9,acossta,2026-12-18 18:38:21
+50910716,"Open Source, Inc: The World's Largest Company Doesn't Even Exist",worldnews,5,1,pzuraq,2026-12-18 18:38:21
+50926113,Canadian Government's Digital disruption checklist,worldnews,11,2,hettygreen,2026-12-18 18:38:21
+50942302,US power grid operator warns of blackouts next summer due to datacenters,worldnews,7,0,beardyw,2026-12-18 18:38:21
+50892234,"Europe, China Hit Major EV Milestones",worldnews,40,14,speckx,2026-12-18 18:38:21
+50925727,Facebook Bans Account of Pulitzer Prize Winner Documenting Russian War Crimes,worldnews,23,1,rmason,2026-12-18 18:38:21
+50943885,"Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",sports,71,12,weidlingc,2026-12-18 18:38:21
+50931295,Crickets: Messages over Sound,sports,28,2,velmu,2026-12-18 18:38:21
+50938488,"Booking.com breach exposes user passports, ID cards, and selfies",sports,30,5,_____k,2026-12-18 18:38:21
+50932149,Where Do College Football Recruits Come From?,sports,4,0,HermanMartinus,2026-12-18 18:38:21
+50911427,"Sports betting reportedly linked to increases in US bankruptcy, suicide",sports,62,16,nephihaha,2026-12-18 18:38:21
+50898243,Massachusetts court blocks Kalshi from offering sports betting in the state,sports,37,4,ortusdux,2026-12-18 18:38:21
+50890361,Physical simulation of vinyl record player,sports,4,0,smusamashah,2026-12-18 18:38:21
+50942178,"Magnolia, a free post-quantum CA operated in Europe",science,412,54,toomuchtodo,2026-12-18 18:38:21
+50946743,Show HN: FusionAuth Experimental Agent Sandbox,science,4,0,mooreds,2026-12-18 18:38:21
+50949159,"Crypto thefts soar past $9B to new high, researchers say",science,3,0,artifix,2026-12-18 18:38:21
+50927987,CU scientists discover first new land mammal from the US in 8 decades,science,85,8,caminanteblanco,2026-12-18 18:38:21
+50944309,"Go, 256-Bit ECC, and Post-Quantum Cryptography",science,13,1,todsacerdoti,2026-12-18 18:38:21
+50901760,Why scientists can't recreate the sound of Stradivarius violins,science,128,212,1659447091,2026-12-18 18:38:21
+50891230,Algorithmic wage experiments destabilize nursing,science,232,249,50kIters,2026-12-18 18:38:21
+50935789,Claude started blocking family history DNA research,science,32,2,cft,2026-12-18 18:38:21
+50892557,"NIH director says ""Havana syndrome"" research was manipulated, unethical",science,267,249,rbanffy,2026-12-18 18:38:21
+50929711,Black Pregnant Patients Targeted in Unauthorized Drug Study at Queens Hospital,science,8,2,randycupertino,2026-12-18 18:38:21
+50936237,ESA member states approve 1% of funding required for human spaceflight program,science,5,1,Brajeshwar,2026-12-18 18:38:21
+50913504,"SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",science,24,22,gmays,2026-12-18 18:38:21
+50932988,OpenBSD 64 bit architectures now randomize kernel virtual address space,science,5,0,peter_hansteen,2026-12-18 18:38:21
+50903791,NASA's IMAP Reveals New Structures at Solar System's Edge Science,science,3,0,rbanffy,2026-12-18 18:38:21
+50901811,Bach and the Musical Möbius Strip,entertainment,78,22,vismit2000,2026-12-18 18:38:21
+50937717,Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists,entertainment,273,137,chalmovsky,2026-12-18 18:38:21
+50908817,Lyria 4: Evolving music generation into co-production,entertainment,129,131,aanet,2026-12-18 18:38:21
+50937697,Rome: Rise and Fall – A new C64 strategy game,entertainment,6,0,ibobev,2026-12-18 18:38:21
+50907698,Show HN: A score-synced annotated listening guide for classical music,entertainment,7,0,tamersalama,2026-12-18 18:38:21
+50910692,LG TVs may use custom code to improve results of independent benchmarks,entertainment,29,5,josephh,2026-12-18 18:38:21
+50910682,Smart TVs caught recognizing review site benchmarks and adjusting performance,entertainment,19,4,mraniki,2026-12-18 18:38:21

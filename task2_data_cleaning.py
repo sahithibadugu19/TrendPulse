@@ -1,4 +1,4 @@
-
+﻿
 import json
 import os
 from datetime import datetime
@@ -6,7 +6,7 @@ from datetime import datetime
 import pandas as pd
 
 # Input and output file paths
-INPUT_FILE = "data/trends_20261214.json"
+INPUT_FILE = "data/trends_20261218.json"
 OUTPUT_DIR = "data"
 
 # Required columns
@@ -169,3 +169,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

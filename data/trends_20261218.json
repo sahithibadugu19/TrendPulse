@@ -1,0 +1,686 @@
+[
+    {
+        "post_id": 50948647,
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "category": "technology",
+        "score": 168,
+        "num_comments": 66,
+        "author": "matt_d",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50947421,
+        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+        "category": "technology",
+        "score": 356,
+        "num_comments": 94,
+        "author": "goodburb",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50947359,
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "category": "technology",
+        "score": 160,
+        "num_comments": 77,
+        "author": "bigwhite",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50931799,
+        "title": "Gmail \"Send as\" for third-party accounts is staying",
+        "category": "technology",
+        "score": 358,
+        "num_comments": 150,
+        "author": "nreece",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50939439,
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "category": "technology",
+        "score": 507,
+        "num_comments": 246,
+        "author": "mkmk",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50946994,
+        "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+        "category": "technology",
+        "score": 83,
+        "num_comments": 34,
+        "author": "Philpax",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50948678,
+        "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+        "category": "technology",
+        "score": 29,
+        "num_comments": 20,
+        "author": "jaequery",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50944080,
+        "title": "Pangram Bounty Claimed",
+        "category": "technology",
+        "score": 251,
+        "num_comments": 195,
+        "author": "Philpax",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50924121,
+        "title": "Internet Friends",
+        "category": "technology",
+        "score": 3024,
+        "num_comments": 628,
+        "author": "bergie",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50936177,
+        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "category": "technology",
+        "score": 729,
+        "num_comments": 294,
+        "author": "natezwe",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50928360,
+        "title": "Google Search now forcing login after 30 results",
+        "category": "technology",
+        "score": 522,
+        "num_comments": 295,
+        "author": "ihuman",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50949205,
+        "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+        "category": "technology",
+        "score": 22,
+        "num_comments": 0,
+        "author": "robtherobber",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50943225,
+        "title": "macOS securityd hands the System keychain master key to any process",
+        "category": "technology",
+        "score": 87,
+        "num_comments": 20,
+        "author": "capncleaver",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50948271,
+        "title": "What Should Students of Machine Learning Still Learn?",
+        "category": "technology",
+        "score": 53,
+        "num_comments": 51,
+        "author": "50kIters",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50931374,
+        "title": "Reflections on xkcd's “Internet Friends”",
+        "category": "technology",
+        "score": 542,
+        "num_comments": 376,
+        "author": "standingpad",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50935626,
+        "title": "If AI takes all the jobs, what will people do all day?",
+        "category": "technology",
+        "score": 147,
+        "num_comments": 403,
+        "author": "tosh",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50935726,
+        "title": "Christianity as an alignment technology",
+        "category": "technology",
+        "score": 133,
+        "num_comments": 257,
+        "author": "cousinbryce",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50936289,
+        "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+        "category": "technology",
+        "score": 59,
+        "num_comments": 19,
+        "author": "justanother",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50938539,
+        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "category": "technology",
+        "score": 442,
+        "num_comments": 192,
+        "author": "attels33",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50934336,
+        "title": "Ask HN: Do you notice any change in the quality of software around you?",
+        "category": "technology",
+        "score": 59,
+        "num_comments": 103,
+        "author": "vld_chk",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50947970,
+        "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+        "category": "technology",
+        "score": 23,
+        "num_comments": 2,
+        "author": "jaynetics",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50906571,
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "category": "technology",
+        "score": 2511,
+        "num_comments": 1282,
+        "author": "edent",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50936869,
+        "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+        "category": "technology",
+        "score": 30,
+        "num_comments": 3,
+        "author": "ecballer17",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50939388,
+        "title": "Technical analysis of the November 2026 security incident",
+        "category": "technology",
+        "score": 173,
+        "num_comments": 147,
+        "author": "wondersky",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50935927,
+        "title": "The campaign to push Northstar web browser into Linux distributions",
+        "category": "technology",
+        "score": 84,
+        "num_comments": 78,
+        "author": "rwmj",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50946561,
+        "title": "My first hardware project in Shenzhen",
+        "category": "worldnews",
+        "score": 137,
+        "num_comments": 62,
+        "author": "meixg",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50918356,
+        "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+        "category": "worldnews",
+        "score": 306,
+        "num_comments": 133,
+        "author": "reimertz",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50912948,
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "category": "worldnews",
+        "score": 1027,
+        "num_comments": 336,
+        "author": "zdw",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50916849,
+        "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+        "category": "worldnews",
+        "score": 338,
+        "num_comments": 246,
+        "author": "nephihaha",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50936494,
+        "title": "Bill C-22 creates the data target Ottawa's own threat assessment warns about",
+        "category": "worldnews",
+        "score": 200,
+        "num_comments": 1,
+        "author": "iamnothere",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50947879,
+        "title": "Show HN: I crawled 999 EU government sites to count ODF vs. Word documents",
+        "category": "worldnews",
+        "score": 6,
+        "num_comments": 0,
+        "author": "inoion",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50903761,
+        "title": "The rich world's sexual recession is getting worse",
+        "category": "worldnews",
+        "score": 130,
+        "num_comments": 305,
+        "author": "geremiiah",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50945838,
+        "title": "Warren to File Bill Creating New Tax on Data Centers",
+        "category": "worldnews",
+        "score": 8,
+        "num_comments": 0,
+        "author": "gmays",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50921499,
+        "title": "Advancing the Model Hardware Standard with Arm",
+        "category": "worldnews",
+        "score": 10,
+        "num_comments": 2,
+        "author": "surprisetalk",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50938286,
+        "title": "US population sees sharp decline in growth as more leave country than enter",
+        "category": "worldnews",
+        "score": 159,
+        "num_comments": 183,
+        "author": "cisc",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50943850,
+        "title": "Netflix's World Cup Deal Includes Free Streams for Watch Parties",
+        "category": "worldnews",
+        "score": 5,
+        "num_comments": 0,
+        "author": "mfiguiere",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50934863,
+        "title": "During WWII, Polish Refugees Found a Home in India (2018)",
+        "category": "worldnews",
+        "score": 6,
+        "num_comments": 0,
+        "author": "nreece",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50946192,
+        "title": "Booking.com warns of third-party breach exposing IDs",
+        "category": "worldnews",
+        "score": 9,
+        "num_comments": 0,
+        "author": "ftchd",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50946609,
+        "title": "Ban on Chinese cars makes US auto market envy of the world",
+        "category": "worldnews",
+        "score": 6,
+        "num_comments": 2,
+        "author": "1659447091",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50947180,
+        "title": "Toyota Turns to China for Lessons in Building Cars Faster and Cheaper",
+        "category": "worldnews",
+        "score": 6,
+        "num_comments": 2,
+        "author": "toomuchtodo",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50946007,
+        "title": "China Logs 12-Hour Days While Germany Fights to Keep Its 35-Hour Week",
+        "category": "worldnews",
+        "score": 5,
+        "num_comments": 4,
+        "author": "RestlessMind",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50949025,
+        "title": "Finland warns Russian intelligence tried to hijack Signal accounts",
+        "category": "worldnews",
+        "score": 7,
+        "num_comments": 2,
+        "author": "giuliomagnifico",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50907830,
+        "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+        "category": "worldnews",
+        "score": 50,
+        "num_comments": 9,
+        "author": "acossta",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50910716,
+        "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
+        "category": "worldnews",
+        "score": 5,
+        "num_comments": 1,
+        "author": "pzuraq",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50926113,
+        "title": "Canadian Government's Digital disruption checklist",
+        "category": "worldnews",
+        "score": 11,
+        "num_comments": 2,
+        "author": "hettygreen",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50942302,
+        "title": "US power grid operator warns of blackouts next summer due to datacenters",
+        "category": "worldnews",
+        "score": 7,
+        "num_comments": 0,
+        "author": "beardyw",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50892234,
+        "title": "Europe, China Hit Major EV Milestones",
+        "category": "worldnews",
+        "score": 40,
+        "num_comments": 14,
+        "author": "speckx",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50925727,
+        "title": "Facebook Bans Account of Pulitzer Prize Winner Documenting Russian War Crimes",
+        "category": "worldnews",
+        "score": 23,
+        "num_comments": 1,
+        "author": "rmason",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50943885,
+        "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+        "category": "sports",
+        "score": 71,
+        "num_comments": 12,
+        "author": "weidlingc",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50931295,
+        "title": "Crickets: Messages over Sound",
+        "category": "sports",
+        "score": 28,
+        "num_comments": 2,
+        "author": "velmu",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50938488,
+        "title": "Booking.com breach exposes user passports, ID cards, and selfies",
+        "category": "sports",
+        "score": 30,
+        "num_comments": 5,
+        "author": "_____k",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50932149,
+        "title": "Where Do College Football Recruits Come From?",
+        "category": "sports",
+        "score": 4,
+        "num_comments": 0,
+        "author": "HermanMartinus",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50911427,
+        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+        "category": "sports",
+        "score": 62,
+        "num_comments": 16,
+        "author": "nephihaha",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50898243,
+        "title": "Massachusetts court blocks Kalshi from offering sports betting in the state",
+        "category": "sports",
+        "score": 37,
+        "num_comments": 4,
+        "author": "ortusdux",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50890361,
+        "title": "Physical simulation of vinyl record player",
+        "category": "sports",
+        "score": 4,
+        "num_comments": 0,
+        "author": "smusamashah",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50942178,
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "category": "science",
+        "score": 412,
+        "num_comments": 54,
+        "author": "toomuchtodo",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50946743,
+        "title": "Show HN: FusionAuth Experimental Agent Sandbox",
+        "category": "science",
+        "score": 4,
+        "num_comments": 0,
+        "author": "mooreds",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50949159,
+        "title": "Crypto thefts soar past $9B to new high, researchers say",
+        "category": "science",
+        "score": 3,
+        "num_comments": 0,
+        "author": "artifix",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50927987,
+        "title": "CU scientists discover first new land mammal from the US in 8 decades",
+        "category": "science",
+        "score": 85,
+        "num_comments": 8,
+        "author": "caminanteblanco",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50944309,
+        "title": "Go, 256-Bit ECC, and Post-Quantum Cryptography",
+        "category": "science",
+        "score": 13,
+        "num_comments": 1,
+        "author": "todsacerdoti",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50901760,
+        "title": "Why scientists can't recreate the sound of Stradivarius violins",
+        "category": "science",
+        "score": 128,
+        "num_comments": 212,
+        "author": "1659447091",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50891230,
+        "title": "Algorithmic wage experiments destabilize nursing",
+        "category": "science",
+        "score": 232,
+        "num_comments": 249,
+        "author": "50kIters",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50935789,
+        "title": "Claude started blocking family history DNA research",
+        "category": "science",
+        "score": 32,
+        "num_comments": 2,
+        "author": "cft",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50892557,
+        "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+        "category": "science",
+        "score": 267,
+        "num_comments": 249,
+        "author": "rbanffy",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50929711,
+        "title": "Black Pregnant Patients Targeted in Unauthorized Drug Study at Queens Hospital",
+        "category": "science",
+        "score": 8,
+        "num_comments": 2,
+        "author": "randycupertino",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50936237,
+        "title": "ESA member states approve 1% of funding required for human spaceflight program",
+        "category": "science",
+        "score": 5,
+        "num_comments": 1,
+        "author": "Brajeshwar",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50913504,
+        "title": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
+        "category": "science",
+        "score": 24,
+        "num_comments": 22,
+        "author": "gmays",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50932988,
+        "title": "OpenBSD 64 bit architectures now randomize kernel virtual address space",
+        "category": "science",
+        "score": 5,
+        "num_comments": 0,
+        "author": "peter_hansteen",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50903791,
+        "title": "NASA's IMAP Reveals New Structures at Solar System's Edge Science",
+        "category": "science",
+        "score": 3,
+        "num_comments": 0,
+        "author": "rbanffy",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50901811,
+        "title": "Bach and the Musical Möbius Strip",
+        "category": "entertainment",
+        "score": 78,
+        "num_comments": 22,
+        "author": "vismit2000",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50937717,
+        "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+        "category": "entertainment",
+        "score": 273,
+        "num_comments": 137,
+        "author": "chalmovsky",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50908817,
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "category": "entertainment",
+        "score": 129,
+        "num_comments": 131,
+        "author": "aanet",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50937697,
+        "title": "Rome: Rise and Fall – A new C64 strategy game",
+        "category": "entertainment",
+        "score": 6,
+        "num_comments": 0,
+        "author": "ibobev",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50907698,
+        "title": "Show HN: A score-synced annotated listening guide for classical music",
+        "category": "entertainment",
+        "score": 7,
+        "num_comments": 0,
+        "author": "tamersalama",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50910692,
+        "title": "LG TVs may use custom code to improve results of independent benchmarks",
+        "category": "entertainment",
+        "score": 29,
+        "num_comments": 5,
+        "author": "josephh",
+        "collected_at": "2026-12-18 18:38:21"
+    },
+    {
+        "post_id": 50910682,
+        "title": "Smart TVs caught recognizing review site benchmarks and adjusting performance",
+        "category": "entertainment",
+        "score": 19,
+        "num_comments": 4,
+        "author": "mraniki",
+        "collected_at": "2026-12-18 18:38:21"
+    }
+]

@@ -1,5 +1,6 @@
 category,story_count,mean_score,median_score,mean_comments,total_comments
-entertainment,12,167.67,91.5,85.58,1027
-science,15,407.2,122.0,187.33,2810
-technology,25,233.04,102.0,101.4,2535
-worldnews,19,217.58,146.0,82.84,1574
+entertainment,7,77.29,29.0,42.71,299
+science,14,87.21,18.5,57.14,800
+sports,7,33.71,30.0,5.57,39
+technology,25,422.08,160.0,201.28,5032
+worldnews,23,108.74,10.0,56.74,1305

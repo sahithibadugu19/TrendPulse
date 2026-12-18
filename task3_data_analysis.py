@@ -1,11 +1,11 @@
-
+﻿
 import os
 import re
 import pandas as pd
 import numpy as np
 
 # Input and output paths
-INPUT_FILE = "data/trends_clean_20261214.csv"
+INPUT_FILE = "data/trends_clean_20261218.csv"
 OUTPUT_DIR = "data"
 
 
@@ -169,3 +169,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
